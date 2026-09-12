@@ -1,0 +1,17 @@
+# =========================
+# LangChain Ecosystem
+# =========================
+
+langchain-community
+langchain_text_splitters
+langchain_google_genai
+dotenv
+
+
+
+# =========================
+# Vector Databases
+# =========================
+faiss-cpu
+
+sentence-transformers
